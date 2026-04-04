@@ -52,8 +52,8 @@ s_h('StatusLineNC', { fg = colors.gray, bg = colors.dark_bg })
 s_h('WildMenu', { fg = colors.black, bg = colors.yellow })
 s_h('MatchParen', { bg = colors.visual_bg, bold = true })
 s_h('Visual', { bg = colors.visual_bg })
-s_h('Search', { fg = colors.black, bg = colors.yellow })
-s_h('IncSearch', { fg = colors.black, bg = colors.yellow })
+s_h('Search', { fg = colors.black, bg = colors.cyan })
+s_h('IncSearch', { fg = colors.black, bg = colors.cyan })
 
 -- Base Syntax
 s_h('Comment', { fg = colors.gray, italic = true })
