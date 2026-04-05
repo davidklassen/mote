@@ -130,7 +130,7 @@ s_h('@keyword.repeat', { link = 'Keyword' })
 s_h('@keyword.import', { link = 'Keyword' })
 s_h('@keyword.exception', { link = 'Keyword' })
 s_h('@operator', { link = 'Operator' })
-s_h('@label', { link = 'Keyword' })
+s_h('@label', { link = 'Normal' })
 
 s_h('@variable', { fg = colors.foreground })
 s_h('@variable.builtin', { fg = colors.foreground })
